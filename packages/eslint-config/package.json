@@ -6,6 +6,7 @@
   "exports": {
     "./base": "./base.js",
     "./next-js": "./next.js",
+    "./vite": "./vite.js",
     "./react-internal": "./react-internal.js"
   },
   "devDependencies": {
