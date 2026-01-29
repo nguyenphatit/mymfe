@@ -1,12 +1,19 @@
 import { useState } from 'react'
 import { Button } from '@workspace/ui/components/button'
+import { authClient } from './lib/auth-client'
+import { ButtonLogin } from './components/ButtonLogin'
+import { ButtonLogout } from './components/ButtonLogout'
 
 function App() {
   const [count, setCount] = useState(0)
+  const { data: session } = authClient.useSession()
 
   return (
     <div className="flex min-h-svh flex-col items-center justify-center gap-6 p-8">
       <h1 className="text-2xl font-bold">Users Remote</h1>
+      <ButtonLogin />
+      <ButtonLogout />
+      <div>Hello, {session?.user?.name}</div>
       <div className="flex flex-col items-center gap-4">
         <Button onClick={() => setCount((c) => c + 1)}>
           count is {count}
