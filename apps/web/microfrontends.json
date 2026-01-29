@@ -16,7 +16,9 @@
       },
       "routing": [
         {
-          "paths": ["/users/:path*"]
+          "paths": [
+            "/users/:path*"
+          ]
         }
       ]
     }
